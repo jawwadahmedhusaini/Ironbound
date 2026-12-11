@@ -1,0 +1,6 @@
+{
+  "name": "IRONBOUND: Sector 09",
+  "description": "Tactical 3D first-person and third-person shooter set in an industrial logistics compound with ballistics, cover AI, destructible props, and modular weapons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
